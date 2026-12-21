@@ -1,0 +1,19 @@
+equal of two numbers :
+
+#include<stdio.h>
+void main()
+{
+    int a;
+    int b;
+    printf("enter a value=");
+    scanf( "%d" , &a);
+    printf("enter b value=");
+    scanf("%d" , &b);
+    if(a==b){
+        printf("the two numbers are equal");
+    }
+    else{
+            printf("the two numbers are not equal");
+        }
+}
+    
